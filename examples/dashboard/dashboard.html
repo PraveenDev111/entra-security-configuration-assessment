@@ -51,6 +51,8 @@
   .side button:hover { background: var(--soft); }
   .side button.on { background: var(--brand-soft); color: var(--brand-dark); font-weight: 500; }
   .side svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .side .disclaimer { margin-top: 18px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--soft); color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+  .side .disclaimer b { display: block; color: var(--text); margin-bottom: 3px; }
   .content { flex: 1; min-width: 0; padding: 22px 26px 30px; }
   .pagehead { margin-bottom: 16px; display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
   #pageTools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 12.5px; }
@@ -62,7 +64,7 @@
   .s2 { grid-column: span 2; } .s3 { grid-column: span 3; } .s4 { grid-column: span 4; } .s5 { grid-column: span 5; } .s6 { grid-column: span 6; } .s7 { grid-column: span 7; } .s8 { grid-column: span 8; } .s12 { grid-column: span 12; }
   @media (max-width: 1450px) { .s2 { grid-column: span 4; } }
   @media (max-width: 1200px) { .s3, .s4, .s5, .s7, .s8 { grid-column: span 6; } }
-  @media (max-width: 860px) { .s2, .s3, .s4, .s5, .s6, .s7, .s8 { grid-column: span 12; } .shell { flex-direction: column; } .side { width: 100%; position: static; display: flex; gap: 6px; padding: 8px 14px 0; } .side button { width: auto; margin: 0; } .content { padding: 16px 14px; } }
+  @media (max-width: 860px) { .s2, .s3, .s4, .s5, .s6, .s7, .s8 { grid-column: span 12; } .shell { flex-direction: column; } .side { width: 100%; position: static; display: flex; gap: 6px; padding: 8px 14px 0; } .side button { width: auto; margin: 0; } .side .disclaimer { width: 100%; margin: 6px 0 8px; } .content { padding: 16px 14px; } }
   .panelhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
   .link { background: none; border: 0; color: var(--brand); cursor: pointer; font: inherit; font-size: 12.5px; padding: 0; }
   .na { color: var(--muted); font-size: 13px; padding: 10px 12px; background: var(--soft); border-radius: 8px; }
@@ -162,6 +164,7 @@
     <button data-page="users"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.300 2.700-5.500 6-5.500s6 2.200 6 5.500"/><path d="M16 5.500a3 3 0 0 1 0 5.500M18.500 19c0-2.300-1-4-2.500-5"/></svg>Users and licences</button>
     <button data-page="devices"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="11" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Devices</button>
     <button data-page="apps"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>Applications</button>
+    <div class="disclaimer"><b>Illustrative only</b>The data comes from valid tenants, but this dashboard is for illustration purposes only. It is not a production dashboard.</div>
   </aside>
   <main class="content">
     <div id="empty" class="card empty hidden">
